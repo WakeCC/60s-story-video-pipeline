@@ -1,0 +1,25 @@
+name: narrated_video_music_mix
+title: Mix background music for a narrated video
+description: Choose, segment and mix background music that fits each story beat and stays audible under narration in a short narrated video.
+category: Media
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:d5e99fcf-d3b7-4f9e-ba41-03edf717f4bc
+  - message:309eb2dd-52aa-4f20-95d4-98d864d98f74
+  - message:a7c9d135-becb-4399-b615-6b38b32319ef
+  - message:884543d6-72d3-40b9-8e26-a71c40591140
+  - message:d1548fa2-f543-4d47-8a1c-5670a2c40219
+  - message:assistant-msg-01a267a5-41fa-7163-b849-75b097fedd08
+  - ~/workspace/custom-skills/video-production-workflow/SKILL.md
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 day window, no narrated video delivery needs more than one user correction about background music loudness or fit, and every such delivery reports a measured pause level per music segment and whether the full mix was listened to.
+    window_days: 30
+  needs_review: false
+  rationale: 'One narrated video took four music iterations. Pause levels of minus 52.6, minus 43.4 and minus 39.5 dB each drew a user correction that the music was too quiet (message:d5e99fcf-d3b7-4f9e-ba41-03edf717f4bc, message:309eb2dd-52aa-4f20-95d4-98d864d98f74, message:a7c9d135-becb-4399-b615-6b38b32319ef), and minus 29.8 dB with limiting and ducking was accepted for volume. The user then rejected the music content as not fitting the video (message:884543d6-72d3-40b9-8e26-a71c40591140) and stressed choosing music that fits the content (message:d1548fa2-f543-4d47-8a1c-5670a2c40219). The segmented remake still delivered with its level arc inverted against intent and without a full listen (message:assistant-msg-01a267a5-41fa-7163-b849-75b097fedd08). The existing video-production-workflow skill only says to keep music under the voice and gives overall mix targets, with no pause level target, no story beat segmentation, no per segment gain normalization to an intended arc, and no full listen check. Skill search found no other skill covering music mixing under narration. This new managed skill adds only that method. Other surfaces checked and not proposed on: the 3 failed cron runs were all tech-hotspots-x-copy-30m worker not finished with no deeper mechanism in the packet, the Toutiao hotspot and image lessons are already encoded in toutiao-pipeline and memory while toutiao_pre_publish_check is inside its measurement window to 2027-01-04, and the 4 learned skills are below the consolidation threshold.'
+  review_after: 2027-01-11T02:40:37.098960+00:00
+  reviewed_at: 2026-12-12T02:40:37.098960+00:00
+  run_id: sirun_2470a3128f6141da9e5a4d1e0a194105
