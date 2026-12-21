@@ -23,7 +23,7 @@ git clone https://github.com/WakeCC/60s-story-video-pipeline.git
 cd 60s-story-video-pipeline
 bash install.sh
 ```
-install.sh 把总控技能装到 `~/workspace/custom-skills/` 并跑自检。其余 15 个依赖技能见 [DEPENDENCIES.md](DEPENDENCIES.md)，请到各自原仓库安装，本仓不打包分发第三方技能。
+install.sh 把全部 16 个技能一次性装到 `~/workspace/custom-skills/` 并跑自检，装完即可跑完整 9 步。技能清单与来源见 [DEPENDENCIES.md](DEPENDENCIES.md)。
 
 ## 使用
 把下面这段发给你的 AI，再给题材：
@@ -37,4 +37,4 @@ install.sh 把总控技能装到 `~/workspace/custom-skills/` 并跑自检。其
 - 样本：examples/ 下张仲景饺子传说（冬至时令）、宋定伯捉鬼（悬疑反转），均为在制样本
 
 ## 许可
-本仓自有内容（总控技能、文档、脚本、样本）MIT。依赖技能归各自作者，按其原仓库许可使用。
+本仓自有内容（总控技能、文档、脚本、样本）MIT。打包的第三方技能归各自作者所有，保留原许可与署名，如作者要求移除请提 Issue。
