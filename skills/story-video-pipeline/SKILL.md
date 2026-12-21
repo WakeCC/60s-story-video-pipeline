@@ -42,7 +42,7 @@ description: 视频/短剧一条龙总流水线：串联全部已装视频技能
 1. **编剧导演** → `director-agent`：点子/小说→可读剧本、人物行动、对白、导演方案。
 2. **生产控制** → `ai-short-drama-production`：节拍合同、资产索引、调度图、布光图、动作账本、生成前 QC。
 3. **资产锁定** → `character-asset` + `scene-asset` + `prop-asset`：人物三视图、场景主图+反打、道具合同，跨镜头同一世界。
-4. **类型视觉** → 按题材选一：`wuxia-design` 武侠 / `epic-design` 史诗 / `fantasy-design` 奇幻 / `horror-design` 恐怖 / `noir-design` 黑色犯罪 / `romance-design` 爱情 / `war-design` 战争 / `cyberpunk-design` 赛博朋克 / `female-image-aesthetics` 女性影像 / `guofeng-visual-director` 古风（历史典故默认走它，区分历史还原/架空/风格化）/ `hard-sci-fi-visual-director` 硬科幻。复杂机位走位先验：`whitebox-previs-executor` 3D 白模预演（需 Blender，未装前只能出规格不能渲染）。
+4. **类型视觉** → 按题材选一：`wuxia-design` 武侠 / `epic-design` 史诗 / `fantasy-design` 奇幻 / `horror-design` 恐怖 / `noir-design` 黑色犯罪 / `romance-design` 爱情 / `war-design` 战争 / `cyberpunk-design` 赛博朋克 / `female-image-aesthetics` 女性影像。历史古风题材注意：guofeng 实验包未装，用 wuxia/epic + 资产合同兜底并标注。
 5. **分镜摄影** → `ai-storyboard-director`：观看顺序、调度、机位光学、运镜节奏，编译六模块母提示词。
 6. **生成** → 二选一：`vimax`（多镜头并行、角色参考复用，需三 API Key，花钱先报量确认）或 `produce-ai-video` 统筹云端内置生成。单镜测试先行，过了再批量。
 7. **对口型** → `lip-sync-avatar-reel`：只对正脸说话镜头做，豆包配音转 16kHz 单声道 WAV 喂模型；免费走 Kaggle T4 跑 MuseTalk 1.5 / LatentSync 1.5，付费云 API 花钱先报量确认。
@@ -62,4 +62,4 @@ description: 视频/短剧一条龙总流水线：串联全部已装视频技能
 - museflow-video v4 未实测：不进本链，实测通过后再评估替换生成步。
 - 视频额度为 7 天滚动、不可预估：生成失败先查额度，不盲重试。
 - ViMax 未配三 API Key（LLM/图像/视频）、依赖未装：B 链第 6 步走 ViMax 前先确认，未配改走 produce-ai-video + 云端生成。
-- ai-film-skills 实验包 3 个已装（2026-12-20 用户令全装：hard-sci-fi-visual-director、whitebox-previs-executor、guofeng-visual-director v0.1.1），ai-film-skills 共 22 个齐全。whitebox 渲染需 Blender，本机未装，装前只能出预演规格/校验。
+- ai-film-skills 实验包 3 个未装（hard-sci-fi-visual-director、whitebox-previs-executor、guofeng-visual-director）：要用先补装。
