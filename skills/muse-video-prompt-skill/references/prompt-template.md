@@ -1,4 +1,4 @@
-# 六字段提示词模板
+# 2段式提示词模板
 
 > 思想借鉴 LuoJiangYong/muse-video-skill 的 six-part prompt，字段按本工作流重写。
 > 写完后给用户定稿，定稿原样传入 `media.generate_video`。

@@ -34,7 +34,7 @@ description: 视频/短剧一条龙总流水线：串联全部已装视频技能
 2. **人物定妆锁定** → `fixed_camera_video_series`
    - 先出定妆图锁人物长相服装，后续每段引用同一锁定描述；奶蛙题材改走奶蛙模型包 `~/workspace/characters/naiwa/`，不走本步通用锁定。
 3. **视频提示词** → `muse-video-prompt-skill`
-   - 六字段提示词模板；60 秒竖屏拆 2×30 秒（单段上限 30 秒），第 1 条尾帧接第 2 条首帧（串行尾帧接力），台账段数记 2。
+   - 2段式提示词模板；60 秒竖屏拆 2×30 秒（单段上限 30 秒），第 1 条尾帧接第 2 条首帧（串行尾帧接力），台账段数记 2。
    - 旁白型画面与口播逐句对应，绝不重复画面凑时长；对话型台词逐句写进提示词并标明说话人，不说话的人写明闭嘴。
    - 原片/参考为写实 3D 时风格锁定：全程 photorealistic 3D render + 材质反光/景深等质感词，禁用 game key art / illustration / cartoon，负面词加 no cartoon, no illustration。
 4. **生成画面** → 云端内置视频生成（不用 Kaggle，Kaggle 留作 LoRA/MusicGen）
