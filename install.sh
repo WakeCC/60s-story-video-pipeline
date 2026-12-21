@@ -11,4 +11,4 @@ for d in "$SRC"/*/; do
 done
 echo "--- 自检 ---"
 python3 "$(dirname "$0")/selfcheck.py" "$DEST"
-echo "依赖技能见 DEPENDENCIES.md,请到原仓库安装;配音Key自己配置"
+echo "16个技能已装齐;配音Key自己配置,视频额度靠自己账号"
