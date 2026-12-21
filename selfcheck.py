@@ -1,11 +1,8 @@
 #!/usr/bin/env python3
 """自检: 总控技能已装/依赖技能齐全度/无密钥/ffmpeg与python"""
 import os, shutil, sys
-CORE = ["story-video-pipeline"]
-DEPS = ["story-studio","fixed_camera_video_series","muse-video-prompt-skill",
-"volcengine-doubao","multi-voice-dubbing","narrated_video_music_mix","sfx-library",
-"elevenlabs-sound-effects","video-restore","scenario-video-color-grade",
-"remotion-captions","cover-title-analytics","social-video-reframe","rea-video","ai-video-replica"]
+CORE = ["story-video-pipeline","story-studio","fixed_camera_video_series","muse-video-prompt-skill","volcengine-doubao","multi-voice-dubbing","narrated_video_music_mix","sfx-library","elevenlabs-sound-effects","video-restore","scenario-video-color-grade","remotion-captions","cover-title-analytics","social-video-reframe","rea-video","ai-video-replica"]
+DEPS = []
 dest = sys.argv[1] if len(sys.argv) > 1 else os.path.expanduser("~/workspace/custom-skills")
 ok = True
 for n in CORE:
