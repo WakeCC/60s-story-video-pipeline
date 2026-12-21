@@ -1,6 +1,11 @@
 # 技能清单（16 个已全部打包，install.sh 一次性安装）
 
-第三方技能来源：rea-video（JuneYaooo/rea-video）、ai-video-replica 与 volcengine-doubao（hiwise/qm-muse-skill）、muse-video-prompt-skill、story-studio；其余为本仓作者自写。第三方技能归各自作者，保留原许可与署名。
+第三方技能来源与许可：
+- story-studio：https://github.com/konlu/story-studio ，CC BY-NC-SA 4.0（署名、非商用、相同方式共享）
+- rea-video：https://github.com/JuneYaooo/rea-video ，归原作者
+- ai-video-replica、volcengine-doubao：https://github.com/hiwise/qm-muse-skill ，归原作者
+- muse-video-prompt-skill：MIT
+其余 11 个为本仓作者自写，MIT。
 
 | 技能 | 用途 | 步 |
 |---|---|---|
