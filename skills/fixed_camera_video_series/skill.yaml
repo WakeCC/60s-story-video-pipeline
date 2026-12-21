@@ -1,0 +1,22 @@
+name: fixed_camera_video_series
+title: Fixed camera video series
+description: Produce a multi-segment video series with one locked camera view and consistent characters across every segment, and lock a character model pack before generating a character-led video or GIF.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:29523846-6d86-4820-adfe-ac160f9b8cd0
+  - ~/MEMORY.md
+  - runtime-child:c0d915ad-7fb0-5b1e-82e6-bcbee647bd2e
+  - runtime-child:f2a71f4d-b842-5892-806a-36a0ce7bd837
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 day window, if a character-led video or GIF is produced from a supplied reference, no delivery claims the character matches the reference without naming every checklist item checked, and no segment needs a full redo for a checklist item that was claimed as passed.
+    window_days: 30
+  needs_review: false
+  rationale: 'The user supplied a three-view template and ordered consistency with it (message:29523846-6d86-4820-adfe-ac160f9b8cd0 and the template messages in the window), then complained the output differed far too much, and on re-challenge the assistant found the eyes, head share, and belly diverged and that earlier face-unchanged verdicts were void, as recorded in ~/MEMORY.md. Video generation redrew the character instead of editing the reference, added ears, nose, eyebrows, and a smile the reference did not show, and GIF faces drifted while the locked-reference skill was only retrieved late. The existing managed skill checks face and costume against one reference still in general terms but has no locked pack, no itemised checklist, no pose-only edit rule, and no bar on a general pass claim before checking. This update is distinct from the 2026-11-11 locked-camera change: it adds only the character pack section to that managed skill. Skill search confirmed no other skill covers character consistency from a three-view reference.'
+  review_after: 2027-01-04T02:26:42.376824+00:00
+  reviewed_at: 2026-12-05T02:26:42.376824+00:00
+  run_id: sirun_86d22643a8134593a623926655ebe869
