@@ -37,4 +37,8 @@ install.sh 把全部 16 个技能一次性装到 `~/workspace/custom-skills/` �
 - 样本：examples/ 下张仲景饺子传说（冬至时令）、宋定伯捉鬼（悬疑反转），均为在制样本
 
 ## 许可
-本仓自有内容（总控技能、文档、脚本、样本）MIT。打包的第三方技能归各自作者所有，保留原许可与署名，如作者要求移除请提 Issue。
+本仓自有内容（总控技能、文档、脚本、样本及自写技能）MIT。
+第三方技能保留原许可与署名：
+- story-studio（konlu/story-studio）：CC BY-NC-SA 4.0，署名、非商用、相同方式共享
+- muse-video-prompt-skill：MIT
+- rea-video（JuneYaooo/rea-video）、ai-video-replica 与 volcengine-doubao（hiwise/qm-muse-skill）：归各自作者，如作者要求移除请提 Issue
